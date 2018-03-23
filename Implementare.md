@@ -4,4 +4,4 @@ Am implementat constructorul care ia ca parametrii nr. de stari si dimensiunea a
 
 check_word(): primesc un string c si verific daca fiecare litera, pe rand, incepand cu prima pana la strlen(c), apartine alfabetului si dupa, daca am o tranzitie din starea actuala cu acea litera intr-o alta stare, merg in acea stare pana cand termin literele din string. In final, verific daca starea in care am ajuns este stare finala, daca da, returnez true, daca nu, false.
 
-In main citest datele DFA-ului dintr-un fisier (DFA.txt) dupa care citesc pe rand cuvintele din fisierul cuvant.txt si le verific cu functia check_word(cuvant); afisez daca apartine sau nu automatului dat.
+In main citesc datele DFA-ului dintr-un fisier (DFA.txt) dupa care citesc pe rand cuvintele din fisierul cuvant.txt si le verific cu functia check_word(cuvant); scriu in fisierul check.txt daca acel cuvant apartine sau nu automatului dat.
